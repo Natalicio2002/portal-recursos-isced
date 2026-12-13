@@ -1,1 +1,1 @@
-# Portal de Recursos Digitais - ISCED-Huíla
+# Repositório de Informática Educativa - Lubango
