@@ -1,1 +1,1 @@
-# Portal de Recursos Digitais - ISCED-Huíla
+# Portal Académico Oficial - ISCED-Huíla
